@@ -1,0 +1,13 @@
+{
+  "name": "jeju-tangerine-market",
+  "version": "1.0.0",
+  "description": "제주 감귤 온라인 쇼핑몰",
+  "main": "index.html",
+  "scripts": {
+    "start": "npx serve .",
+    "dev": "npx serve ."
+  },
+  "keywords": ["tangerine", "jeju", "shopping", "ecommerce"],
+  "author": "",
+  "license": "MIT"
+}
