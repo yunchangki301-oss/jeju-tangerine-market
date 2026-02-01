@@ -1,13 +1,23 @@
 {
   "name": "jeju-tangerine-market",
+  "private": true,
   "version": "1.0.0",
-  "description": "제주 감귤 온라인 쇼핑몰",
-  "main": "index.html",
+  "type": "module",
   "scripts": {
-    "start": "npx serve .",
-    "dev": "npx serve ."
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
   },
-  "keywords": ["tangerine", "jeju", "shopping", "ecommerce"],
-  "author": "",
-  "license": "MIT"
+  "dependencies": {
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "@mantine/core": "^7.12.0",
+    "@mantine/hooks": "^7.12.0",
+    "framer-motion": "^11.5.4",
+    "lucide-react": "^0.439.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.3.1",
+    "vite": "^5.4.2"
+  }
 }

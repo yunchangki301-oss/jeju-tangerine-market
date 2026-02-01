@@ -1,0 +1,64 @@
+/* Global Styles for Premium Feel */
+/* 2026-02-01 15:10:00 */
+
+:root {
+    --mantine-color-orange-light: #fff4e6;
+    --mantine-color-orange-filled: #ff922b;
+    --mantine-color-orange-filled-hover: #f76707;
+}
+
+body {
+    margin: 0;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+    width: 10px;
+}
+
+::-webkit-scrollbar-track {
+    background: #f1f1f1;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #ff922b;
+    border-radius: 5px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: #f76707;
+}
+
+/* Selection Color */
+::selection {
+    background: rgba(255, 146, 43, 0.3);
+    color: #f76707;
+}
+
+/* Smooth Scrolling */
+html {
+    scroll-behavior: smooth;
+}
+
+/* Micro-animations */
+.hover-lift {
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.hover-lift:hover {
+    transform: translateY(-5px);
+}
+
+.glass-header {
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+}
+
+.gradient-text {
+    background: linear-gradient(135deg, #f76707 0%, #fab005 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
